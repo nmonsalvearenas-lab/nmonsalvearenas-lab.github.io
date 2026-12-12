@@ -1,0 +1,127 @@
+{
+  "configVersion": 1,
+  "timestamp": 1797026560003,
+  "index": "/index.html",
+  "assetGroups": [
+    {
+      "name": "app",
+      "installMode": "prefetch",
+      "updateMode": "prefetch",
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "urls": [
+        "/chunk--bzm_0_O.js",
+        "/chunk-B5p4HsFI.js",
+        "/chunk-B8bF-5N_.js",
+        "/chunk-BK18CbxR.js",
+        "/chunk-BLrYQPyC.js",
+        "/chunk-BPCPrN8u.js",
+        "/chunk-BQkwdLWk.js",
+        "/chunk-BTDmq_XU.js",
+        "/chunk-BtPwBkXx.js",
+        "/chunk-CCZuPwRz.js",
+        "/chunk-CYKZCtpL.js",
+        "/chunk-C_OFx0sM.js",
+        "/chunk-C_ldujO1.js",
+        "/chunk-CcRDklnV.js",
+        "/chunk-Ce5G4LNA.js",
+        "/chunk-CkyiShAB.js",
+        "/chunk-Cqysear5.js",
+        "/chunk-CwGGwf5Y.js",
+        "/chunk-DBCrwMLN.js",
+        "/chunk-DomEG7Eq.js",
+        "/chunk-V3Mx5rVc.js",
+        "/chunk-YfPka2k_.js",
+        "/chunk-eRh7jQLE.js",
+        "/chunk-ltK77hz5.js",
+        "/chunk-qbAoxZdl.js",
+        "/favicon.ico",
+        "/index.html",
+        "/main-QAOP34YV.js",
+        "/manifest.webmanifest",
+        "/styles-7PA6YRLM.css"
+      ],
+      "patterns": []
+    },
+    {
+      "name": "assets",
+      "installMode": "lazy",
+      "updateMode": "prefetch",
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "urls": [
+        "/icons/icon-128x128.png",
+        "/icons/icon-144x144.png",
+        "/icons/icon-152x152.png",
+        "/icons/icon-192x192.png",
+        "/icons/icon-384x384.png",
+        "/icons/icon-512x512.png",
+        "/icons/icon-72x72.png",
+        "/icons/icon-96x96.png"
+      ],
+      "patterns": []
+    }
+  ],
+  "dataGroups": [],
+  "hashTable": {
+    "/chunk--bzm_0_O.js": "c95314effe7e0a3aba471b8d44ce09e7c574e80b",
+    "/chunk-B5p4HsFI.js": "2e9df71b1c33c40578d7923643aea3dd9c5b17a4",
+    "/chunk-B8bF-5N_.js": "c50cd4508d0614cc81c5440c9ce6c3ce34ee0516",
+    "/chunk-BK18CbxR.js": "f58024a69eb2f49ee2f37de0550c7990cae51533",
+    "/chunk-BLrYQPyC.js": "b9e81f5b58c45dd9a127efa12ab9d60904276973",
+    "/chunk-BPCPrN8u.js": "9e256660069ea60fecad8bfbafd462a26a60e92c",
+    "/chunk-BQkwdLWk.js": "959479740c2a32860b1a8220a69a114002f5415c",
+    "/chunk-BTDmq_XU.js": "f523e5014d94174bf5f4066fbc1f1580172712e2",
+    "/chunk-BtPwBkXx.js": "04a029eaa889f487bd57e3b28bea0b83bf90e34f",
+    "/chunk-CCZuPwRz.js": "cedb46d0c14c33a8a1bf3fbf7202c128394e9fd6",
+    "/chunk-CYKZCtpL.js": "127664a944ee12f84e3a687e009309ed84054b97",
+    "/chunk-C_OFx0sM.js": "c585432c7ed389fc10d4f64b5e2d7e38efc1c172",
+    "/chunk-C_ldujO1.js": "07a4f21922d67d0b8a1c9dbdd23f77a4420cc04d",
+    "/chunk-CcRDklnV.js": "d6ed541721957def17a7d7cd559be24cf8200afa",
+    "/chunk-Ce5G4LNA.js": "fa0413d95252e1a0cb103872020070dcd2092561",
+    "/chunk-CkyiShAB.js": "feab42cfb8db69901559a980948124e413089159",
+    "/chunk-Cqysear5.js": "d3738829d480013400f3a9608b66bdfb4a0a963d",
+    "/chunk-CwGGwf5Y.js": "093ed041ba1211b0cc77ac361469ed1d43d03b93",
+    "/chunk-DBCrwMLN.js": "ca408c3689319cd7126fec439c84d650384c513d",
+    "/chunk-DomEG7Eq.js": "2e312d5839c8071b2aa555659352fcd8eaf34cf1",
+    "/chunk-V3Mx5rVc.js": "870c73e72d939e7f9eaa47d893d25aba2115d33b",
+    "/chunk-YfPka2k_.js": "db096ee08595d8930321a58906de2b36f6e1fb67",
+    "/chunk-eRh7jQLE.js": "b16abe03966764aaff6469662856203969b40533",
+    "/chunk-ltK77hz5.js": "0148f755556812fd2d4ec20ce03bba5f30502bb9",
+    "/chunk-qbAoxZdl.js": "0e99d2b3d04d0cf5f5e46e64ffbcb3dbf35b4636",
+    "/favicon.ico": "9c39f434fe1261f68c5e3eefdf734630d99c5670",
+    "/icons/icon-128x128.png": "f912963bdc6d5a38d8f1dd0afbaab2ce8d657acb",
+    "/icons/icon-144x144.png": "b155fd5f2fd5d2ea7760721063003c4cd95fd783",
+    "/icons/icon-152x152.png": "eae6e0f0c8afb8aaae339e2a569b43e9238e5e6c",
+    "/icons/icon-192x192.png": "15c4180454633880d98674aa7394656196c91584",
+    "/icons/icon-384x384.png": "94a915751ef6c9282df9aea405ad679230631814",
+    "/icons/icon-512x512.png": "1de182f76f7329dfa8f9fcdd1fdcdd695bea6a99",
+    "/icons/icon-72x72.png": "aa88a6096bd973be7f6d7a5489bfa6bc2463f8c4",
+    "/icons/icon-96x96.png": "7fb8f59c30ce2ff12c700321a0b39e14b3dc8f95",
+    "/index.html": "9f9ec26ff38e8a9a83dbffcc7325945064232dca",
+    "/main-QAOP34YV.js": "b8a3d8af94e619935b04c5adc89a02ef3ed177e4",
+    "/manifest.webmanifest": "a15f6a69b6f7c6bb07eaac7799701d176892918a",
+    "/styles-7PA6YRLM.css": "ea6eceb242ab5602bdfbf6e01f6cbe82e728f912"
+  },
+  "navigationUrls": [
+    {
+      "positive": true,
+      "regex": "^\\/.*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*\\.[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*\\/.*$"
+    }
+  ],
+  "navigationRequestStrategy": "performance"
+}
